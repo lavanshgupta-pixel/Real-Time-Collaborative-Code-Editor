@@ -1,0 +1,10 @@
+import { EditorWorkspace } from '@/components/EditorWorkspace';
+
+interface RoomPageProps {
+  params: Promise<{ roomId: string }>;
+}
+
+export default async function RoomPage({ params }: RoomPageProps) {
+  const { roomId } = await params;
+  return <EditorWorkspace initialRoomId={roomId} />;
+}
